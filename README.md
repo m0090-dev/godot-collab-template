@@ -50,12 +50,17 @@ AI は `PROJECT.md` を読み、役割の選択肢を提示し、役割に合っ
 - プロジェクト雛形 — `project.godot`（1280×720・Compatibility・日本語フォント指定済み）、
   `scenes/main.tscn` ＋ `scripts/main.gd` の最小サンプル、`export_presets.cfg`（Web）、`icon.svg`
 - `assets/fonts/` — 日本語フォント（M PLUS 1p）。既定フォントに日本語がないための同梱
+- `addons/dialogic/` — ノベルパート用アドオン Dialogic 2.0 Alpha 20（設定済み。詳細は `docs/NOTES-godot.md`）
 - `.github/workflows/` — Web 書き出しとブランチ別公開（main はルート、作業ブランチは `/<ブランチ名>/`）、ブランチ削除時の掃除
 - `.github/ISSUE_TEMPLATE/` — リソース依頼・要望の Issue テンプレ（依頼の窓口）
 - `docs/PROJECT.md` — プロジェクト固有の設定（最初に埋める）
 - `docs/START_HERE.md` — 全チャット共通の開始手順（マスター）。GitHub 連携の前提もここ
+- `docs/READING.md` — 読むもの一覧（何を・いつ読むかはここが正）
 - `docs/RULES.md` — 共通ルールの核（プロジェクト固有の追記は PROJECT.md 側へ）
 - `docs/NOTES-godot.md` — Godot 固有の注意
+- `docs/RESOURCES.md` — 差し替え可能リソース（画像・動画・音声・3D）の規約とスロット一覧
+- `docs/RESOURCE_CHECK.md` — 実素材確認の手順（cloudflared で一時的に見せる）
+- `docs/SYNC.md` — 同期対象とプロジェクト固有ファイルの一覧
 - `docs/FOR_PARTNER.md` / `docs/GUIDE_FOR_PARTNER.md` — パートナー（演出担当）向けの配慮メモと平易な説明
 - `docs/roles/` — 役割メモ（演出担当／リソース・管理担当／雛形）
 - `docs/PARTNER_NOTES_TEMPLATE.md` — パートナー向け配慮メモの雛形
